@@ -1,0 +1,7 @@
+{
+  "appId": "com.yozoragames.castledemolition.stg",
+  "appName": "Castle Demolition STG",
+  "webDir": "www",
+  "backgroundColor": "#0b0d10",
+  "ios": { "contentInset": "never", "scrollEnabled": false, "allowsLinkPreview": false, "backgroundColor": "#0b0d10" }
+}

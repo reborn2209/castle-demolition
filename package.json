@@ -1,0 +1,11 @@
+{
+  "name": "castle-demolition",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "ios:sync": "mkdir -p www && cp index.html www/ && cap sync ios",
+    "ios:archive:stg": "sh scripts/archive-stg.sh"
+  },
+  "dependencies": { "@capacitor/core": "8.6.2", "@capacitor/ios": "8.6.2" },
+  "devDependencies": { "@capacitor/cli": "8.6.2" }
+}
